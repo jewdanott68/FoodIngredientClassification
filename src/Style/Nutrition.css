@@ -1,0 +1,113 @@
+/* ===== Container ===== */
+.faq-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 40px 24px;   
+  color: #1f2937;
+}
+
+/* ===== Title ===== */
+.faq-title {
+  margin-top: 50px;
+  margin-bottom: 30px;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #000000;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+.faq-subtitle {
+  font-size: 1rem;
+  margin-bottom: 32px;
+  color: #4b5563;
+}
+
+/* ===== FAQ Item ===== */
+.faq-item {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px 24px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.faq-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== Question ===== */
+.faq-item h3 {
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 8px;
+  color: #047857; /* เขียว */
+}
+
+/* ===== Answer ===== */
+.faq-item p {
+  font-size: 0.95rem;
+  line-height: 1.7;
+  margin: 0;
+  color: #374151;
+}
+
+/* ===== Reference ===== */
+.faq-reference {
+  margin-top: 32px;
+  font-size: 0.85rem;
+  color: #6b7280;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 12px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 600px) {
+  .faq-title {
+    font-size: 1.6rem;
+  }
+
+  .faq-item {
+    padding: 16px 18px;
+  }
+
+  .faq-item h3 {
+    font-size: 1rem;
+  }
+
+  .faq-item p {
+    font-size: 0.9rem;
+  }
+}
+/* ===============================
+   Back Button (เหมือนหน้า analysis)
+================================ */
+
+.back-history-btn-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 32px;   /* เว้นจากเนื้อหาด้านบน */
+  margin-bottom: 24px; /* เว้นนิดเดียวก่อน footer */
+}
+
+.back-history-btn {
+  background-color: #1a510d;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 22px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.back-history-btn:hover {
+  background-color: #185a32;
+}
+
+.back-history-btn:focus {
+  outline: none;
+}
+

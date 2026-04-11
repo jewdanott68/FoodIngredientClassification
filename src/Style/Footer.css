@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap');
+
+.footer-container {
+  background-color: #fff;
+  padding-top: 40px;
+  color: #333;
+  border-top: 1px solid #e0e0e0;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: flex-start;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px 40px;
+  flex-wrap: wrap;
+}
+
+.footer-section {
+  width: 30%;
+  margin-bottom: 40px;
+  text-align: left;
+  line-height: 0.5;
+}
+
+.footer-section h3 {
+  color: #333;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+}
+
+.social-icons {
+  display: flex;
+  gap: 15px;
+}
+
+.social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #fff;
+  border: 2px solid #000;
+  color: #000;
+  text-decoration: none;
+  font-size: 22px;
+  transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+  background-color: #000;
+  color: #fff;
+}
+
+.social-icon.line {
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.social-icon svg {
+  width: 20px;
+  height: 20px;
+  fill: currentColor;
+}
+
+.footer-links {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 15px;
+}
+
+.footer-links a {
+  color: #333;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 400;
+  transition: color 0.2s;
+}
+
+.footer-links a:hover {
+  color: #000;
+  text-decoration: none;
+}
+
+.about-text {
+  line-height: 1.7;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+.footer-copyright {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 18px 0;
+  font-size: 14px;
+  font-weight: 300;
+}
+
+@media (max-width: 992px) {
+  .footer-section {
+    width: 45%;
+  }
+  
+  .footer-section:last-child {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-section {
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-content {
+    flex-direction: column;
+  }
+  
+  .footer-section {
+    width: 100%;
+  }
+}
+.about-text a {
+  text-decoration: underline;
+  color: inherit;        /* ใช้สีเดียวกับข้อความ */
+  cursor: pointer;
+}

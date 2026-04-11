@@ -1,0 +1,546 @@
+/* =========================
+   CONTAINER
+========================= */
+.analyze-container {
+  color: #333;
+  padding: 20px 0;
+}
+
+/* =========================
+   TITLE + DESCRIPTION
+========================= */
+.analyze-title {
+  margin-top: 50px;
+  margin-bottom: 10px;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #000000;
+  text-align: center;
+}
+
+.analyze-description {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 30px;
+  margin-top: 30px;
+}
+
+/* =========================
+   IMAGE FRAME
+========================= */
+.image-frame {
+  width: 80%;
+  max-width: 700px;
+  height: 380px;
+  border: 3px dashed #cccccc;
+  border-radius: 20px;
+  margin: 0 auto 25px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #fafafa;
+}
+
+.preview-img {
+  max-width: 100%;
+  max-height: 100%;
+  border-radius: 15px;
+  object-fit: contain;
+}
+
+.placeholder-text {
+  color: #aaa;
+  font-size: 1.3rem;
+}
+
+/* =========================
+   BUTTON ROW (3 ปุ่มติดกัน)
+========================= */
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.btn-main,
+.analyze-btn-inline {
+  background: #1a510d;
+  color: white;
+  padding: 12px 28px;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+}
+
+/* =========================
+   CAMERA VIEW
+========================= */
+.camera-video {
+  width: 100%;
+  max-height: 350px;
+  border-radius: 10px;
+}
+
+.camera-controls {
+  margin-top: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn-sub {
+  background: #4d4d4d;
+  color: white;
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-size: 16px;
+  border: none;
+}
+
+/* =========================
+   RESULT TABLE
+========================= */
+.result-section h2 {
+  text-align: center;
+  margin-top: 70px;
+  margin-bottom: 20px;
+  color: #555;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* กรอบตาราง */
+.result-table {
+  width: 45%;
+  margin: 0 auto 40px;
+  border-collapse: collapse;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+  border: 1px solid #d0d0d0;        /* ⭐ เพิ่มเส้นรอบตาราง */
+}
+
+/* หัวตาราง */
+.result-table th {
+  background: #5b6d49;
+  color: #fff;
+  padding: 16px;
+  font-size: 17px;
+  border: 1px solid #4a593a;        /* ⭐ เส้นหัวตาราง */
+}
+
+/* ช่องข้อมูล */
+.result-table td {
+  padding: 14px;
+  font-size: 16px;
+  color: #333;
+  border: 1px solid #dcdcdc;        /* ⭐ เส้นระหว่างช่อง */
+}
+
+/* hover สวย ๆ */
+.result-table tr:hover td {
+  background: #f4f6f4;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .image-frame {
+    width: 90%;
+    height: 300px;
+  }
+
+  .btn-main,
+  .analyze-btn-inline {
+    width: 80%;
+  }
+
+  .result-table {
+    width: 90%;
+  }
+}
+
+/* =========================
+   GRAPH SECTION
+========================= */
+
+.chart-section {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.chart-section h2 {
+  font-size: 1.6rem;
+  font-weight: bold;
+  margin-bottom: 25px;
+  color: #3c4a2f;
+}
+
+.chart-wrapper {
+  width: 60%;
+  max-width: 600px;
+  margin: 0 auto 40px;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* ทำให้แผนภูมิ Responsive */
+.chart-wrapper canvas {
+  max-height: 380px !important;
+}
+
+/* มือถือ */
+@media (max-width: 768px) {
+  .chart-wrapper {
+    width: 90%;
+    padding: 15px;
+  }
+}
+
+.summary-section {
+  margin-top: 32px;
+  padding: 24px;
+  background: #f4f7f2;
+  border-radius: 12px;
+}
+
+.summary-text {
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* =========================
+   AI SUMMARY (CSS ONLY)
+========================= */
+
+.result-section p {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 26px 30px;
+  background: #f3f7f2;
+  border-radius: 18px;
+  font-size: 16px;
+  line-height: 1.9;
+  color: #333;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+  position: relative;
+  text-align: left;
+}
+
+/* =========================
+   AI SUMMARY – SAFE VERSION
+   (ไม่กระทบตาราง)
+========================= */
+
+.summary-section {
+  max-width: 900px;
+  margin: 50px auto 40px;
+  padding: 32px 36px;
+  background: linear-gradient(180deg, #f4f7f2, #ffffff);
+  border-radius: 20px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+}
+
+/* หัวข้อ AI */
+.summary-section h2 {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1a510d;
+  margin-bottom: 24px;
+}
+
+/* ตัวข้อความ AI */
+.summary-text {
+  font-size: 1rem;
+  line-height: 1.9;
+  color: #333;
+  text-align: left;
+
+  /* style แบบ insight */
+  border-left: 5px solid #1a510d;
+  padding-left: 20px;
+  margin: 0;
+  position: relative;
+}
+
+/* label AI Insight */
+.summary-text::before {
+  display: block;
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #1a510d;
+  margin-bottom: 14px;
+}
+
+/* หมายเหตุ */
+.summary-section small {
+  display: block;
+  margin-top: 18px;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #666;
+}
+
+/* ================================
+               สารอาหาร
+================================ */
+
+/* ===== Nutrition Card View ===== */
+.nutrition-card-section {
+  margin-top: 40px;
+}
+
+.nutrition-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 10px 15px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* ===== Summary ===== */
+.nutrition-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  font-size: 16px;
+}
+
+/* 🔁 เดิมสีแดง → เปลี่ยนเป็นเขียวสุขภาพ */
+.nutrition-summary .highlight {
+  color: #2f6f3e;          /* เขียวสุขภาพ */
+  font-weight: 600;
+}
+
+.toggle-btn:hover {
+  text-decoration: underline;
+}
+
+/* ===== Detail ===== */
+.nutrition-detail {
+  margin-top: 1px;
+  padding: 5px;
+  border-radius: 8px;
+  background: #f5f8f3;     /* เขียวอ่อน */
+  border: 1px dashed #f8f9f8;
+  max-width: 320px;         /* ⭐ สำคัญ: ไม่ให้กว้างเกิน */
+}
+
+/* หัวข้อใน detail */
+.nutrition-detail p {
+  margin: 0 0 6px 0;
+  padding: 6px 10px;          /* ⭐ ลด padding */
+  font-weight: 600;
+  font-size: 14px;            /* ⭐ ลดขนาดตัวอักษรนิดนึง */
+  color: #2f4f2f;
+
+  background: #f1f5ee;        /* อ่อนกว่าเดิม */
+  border-radius: 6px;         /* โค้งน้อยลง */
+  text-align: center;
+}
+
+/* list */
+.nutrition-detail ul {
+  margin: 0;
+  padding-left: 18px;
+}
+
+/* 🔁 เดิมสีแดง → เปลี่ยนเป็นสีอ่านสบาย */
+.nutrition-detail li {
+  color: #3a3a3a;
+  margin-bottom: 6px;
+  font-size: 15px;
+}
+
+/* หน่วย (g, mg) ถ้ามี span ครอบ */
+.nutrition-detail li span.unit {
+  color: #888;
+  font-size: 14px;
+}
+
+/* ================================
+              ปุ่ม ℹ️
+================================ */
+
+.toggle-btn {
+  margin-left: auto;
+  padding: 8px 16px;
+
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  text-decoration: none;   /* ⭐ สำคัญ */
+}
+
+/* hover */
+.toggle-btn:hover {
+  text-decoration: none;   /* ⭐ กันเส้นใต้ */
+}
+
+/* focus */
+.toggle-btn:focus {
+  outline: none;
+  text-decoration: none;   /* ⭐ กันอีกชั้น */
+}
+
+/* active */
+.toggle-btn:active {
+  transform: scale(0.97);
+  text-decoration: none;
+}
+
+/* ================================
+        อนิเมชันรายละเอียดสารอาหาร
+================================ */
+
+.nutrition-detail {
+  width: 100%;
+  background: #f5f8f3;
+  border: 1px dashed #d9e2d5;
+  border-radius: 10px;
+
+  padding: 0 14px;
+  margin-top: 8px;
+
+  max-height: 0;
+  overflow: hidden;
+
+  opacity: 0;
+  transform: translateY(-6px);
+  pointer-events: none;
+
+  transition:
+    max-height 0.35s ease,
+    padding 0.25s ease,
+    opacity 0.25s ease,
+    transform 0.35s ease;
+}
+
+.nutrition-detail.open {
+  max-height: 300px;
+  padding: 10px 14px;
+
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+
+/* =========================
+   AI SUMMARY CARD
+========================= */
+
+.summary-section{
+  width: 70%;
+  margin: 40px auto;
+  padding: 30px;
+
+  background: #f5f7f3;
+  border-radius: 16px;
+
+  border-left: 6px solid #2f6f3e;
+
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.summary-section h2{
+  color: #1f5e35;
+  margin-bottom: 18px;
+}
+
+.summary-text{
+  white-space: pre-line;
+  line-height: 1.8;
+  font-size: 16px;
+}
+
+.summary-section small{
+  display: block;
+  margin-top: 16px;
+  color: #777;
+}
+
+.food-type-container{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:12px;
+  margin:20px 0 30px 0;
+}
+
+.food-type-label{
+  font-weight:600;
+  font-size:16px;
+  color:#333;
+}
+
+.food-type-select{
+  padding:8px 14px;
+  border-radius:10px;
+  border:1px solid #ddd;
+  background:#f3f3f3;
+  font-size:14px;
+  color:#666;
+}
+
+.food-type-select:disabled{
+  opacity:1;
+  color:#333;
+  background:#f5f5f5;
+  border:1px solid #ddd;
+}
+
+/* โหลดรูป */
+
+.image-frame{
+  position: relative;
+}
+
+.analyze-loading-overlay{
+  position:absolute;
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  background:rgba(255,255,255,0.9);
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  flex-direction:column;
+  z-index:10;
+}
+
+.analyze-loading-img{
+  width:120px;
+}
+
+/* ล็อกจอ */
+
+.analyze-screen-lock{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.01); 
+  z-index: 9999;
+  pointer-events: all;
+}

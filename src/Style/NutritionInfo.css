@@ -1,0 +1,139 @@
+/* ===== PAGE ===== */
+.myplate-page {
+  padding: 70px 40px;
+  /* background-color: #fff; */
+  min-height: 100vh;
+}
+
+.myplate-title {
+  text-align: center;
+  font-size: 40px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.myplate-subtitle {
+  text-align: center;
+  font-size: 16px;
+  color: #666;
+  margin-bottom: 50px;
+}
+
+/* ===== GRID ===== */
+.myplate-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 35px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* ===== CARD ===== */
+.myplate-card {
+  background-color: #ffffff;
+  border-radius: 14px;
+  padding: 40px 20px;
+  text-align: center;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.myplate-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== ICON CIRCLE ===== */
+.myplate-icon {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-size: 42px;
+  color: #fff;
+}
+
+/* ===== TEXT ===== */
+.myplate-text {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+/* ===== COLORS (MyPlate-inspired) ===== */
+.protein {
+  background-color: #7b4ab2;
+}
+
+.carb {
+  background-color: #e67e22;
+}
+
+.vegetable {
+  background-color: #6ab04c;
+}
+
+.fruit {
+  background-color: #e74c3c;
+}
+
+.fat {
+  background-color: #3498db;
+}
+
+/* ===== DESKTOP: 5 COLUMNS ===== */
+@media (min-width: 1200px) {
+  .myplate-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+}
+
+/* ===== INFO SECTION ===== */
+.nutrition-info-list {
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 0 20px;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+/* ===== EACH ITEM ===== */
+.info-item {
+  padding: 26px 0;
+  text-align: center;
+}
+
+.info-item h3 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+.info-item p {
+  font-size: 15.5px;
+  color: #555;
+  line-height: 1.7;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* ===== DIVIDER LINE ===== */
+.info-divider {
+  width: 100%;
+  height: 1px;
+  background-color: #e2e2e2;
+  margin: 28px auto 0;
+}
+
+/* ===== FOOTNOTE ===== */
+.info-note {
+  text-align: center;
+  font-size: 14px;
+  color: #777;
+  margin-top: 40px;
+}

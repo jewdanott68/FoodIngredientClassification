@@ -1,0 +1,404 @@
+/* =========================
+   โครงหลักของหน้า Home
+========================= */
+.homepage-container {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  position: relative;
+}
+
+/* =========================
+   ส่วนของรูปภาพ (Hero Section)
+========================= */
+.image-section {
+  position: relative;
+  width: 100%;
+  height:auto;
+  /* ความสูงเกือบเต็มจอใน Desktop */
+  overflow: hidden;
+}
+
+.image-section img {
+  width: 100%;
+  height: 115%;
+  object-fit: cover;
+  /* ครอบเต็มโดยไม่บิดรูป */
+  display: block;
+}
+
+/* =========================
+   ปุ่ม CTA ลอยบนภาพ
+========================= */
+.cta-button {
+  position: absolute;
+  top: 82%;
+  /* ตำแหน่งใต้ข้อความใน desktop */
+  left: 2.5%;
+  transform: translate(0%, -50%);
+  z-index: 2;
+  background-color: #f08000;
+  color: #fff;
+  border: none;
+  padding: 14px 36px;
+  font-size: 2.2rem;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 600;
+  box-shadow: 0 4px 5px rgb(180, 176, 176);
+  transition: all 0.3s ease;
+
+}
+
+.cta-button:hover {
+  background-color: #c69d45;
+  transform: translate(0, -55%);
+  /* ขยับขึ้นนิดตอน hover */
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+/* =========================
+   Overlay มืดบาง ๆ (ทำให้ปุ่มเด่นขึ้น)
+========================= */
+.image-section::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+/* =========================
+   ส่วนข้อความด้านล่าง (Text Section)
+========================= */
+.text-section {
+  text-align: center;
+  max-width: 900px;
+  margin: 60px auto 80px;
+  padding: 0 20px;
+  color: #333;
+}
+
+.text-section p {
+  font-size: 1.8rem;
+  line-height: 1.8;
+  color: #444;
+  margin-bottom: 0;
+  text-align: justify;
+}
+
+.text-section h1::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  margin: 12px auto 0;
+  border-radius: 4px;
+}
+
+/* =========================
+   เอฟเฟกต์ Scroll Animation (fade-up)
+========================= */
+.fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-up.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* =========================
+   Responsive Design (มือถือ / แท็บเล็ต)
+========================= */
+@media (max-width: 1024px) {
+  .cta-button {
+    font-size: 1.6rem;
+    padding: 12px 28px;
+  }
+}
+
+@media (max-width: 768px) {
+  .image-section {
+    height: auto;
+    /* ✅ ให้ภาพยืดอัตโนมัติ */
+  }
+
+  .image-section img {
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    /* ✅ ไม่ครอบภาพ */
+  }
+
+  .cta-button {
+    top: auto;
+    bottom: 10%;
+    /* ✅ ปุ่มอยู่ล่างของภาพ */
+    left: 50%;
+    transform: translateX(-50%);
+    padding: 10px 24px;
+    font-size: 1.2rem;
+  }
+
+  .text-section h1 {
+    font-size: 1.8rem;
+  }
+
+  .text-section p {
+    font-size: 1rem;
+    line-height: 1.7;
+  }
+}
+
+/* =========================
+   รองรับจอมือถือแนวตั้งพิเศษ (เช่น iPhone)
+========================= */
+@media (max-width: 480px) {
+  .cta-button {
+    bottom: 8%;
+    font-size: 1rem;
+    padding: 10px 22px;
+  }
+
+  .text-section {
+    margin: 40px auto 60px;
+    padding: 0 16px;
+  }
+
+  .text-section p {
+    font-size: 0.95rem;
+  }
+}
+
+/* =========================
+   การ์ดอาหาร 5 หมู่ (Grid)
+========================= */
+
+.section-title {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #5b6d49;
+  text-align: center;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+}
+
+.food-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  margin-top: 20px;
+}
+
+.food-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform .3s ease, box-shadow .3s ease;
+  text-align: center;
+}
+
+.food-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
+}
+
+.food-card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+
+.food-card h2 {
+  font-size: 1.2rem;
+  margin-bottom: 6px;
+  font-weight: 700;
+  color: #000000;
+}
+
+.food-card p {
+  font-size: 0.95rem;
+  color: #444;
+  line-height: 1.4;
+  margin-bottom: 4px;
+  letter-spacing: 0.3px;
+}
+
+
+/* =========================
+   การ์ดสำหรับส่วนเกี่ยวกับ
+========================= */
+
+/* ====== ABOUT SECTION ====== */
+.about-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin-top: 100px;
+  margin-bottom: 100px;
+}
+
+.about-section h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #5B6D49;
+  text-align: center;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+}
+
+/* ====== FEATURE SECTION ====== */
+.feature-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 50px;
+  max-width: 1100px;
+  margin: 50px auto 80px;
+  padding: 0 20px;
+  text-align: center;
+}
+
+.feature-card {
+  padding: 20px;
+}
+
+.feature-card img {
+  width: 90px;
+  height: 90px;
+  margin-bottom: 15px;
+  opacity: 0.9;
+}
+
+.feature-card h3 {
+  font-size: 1.3rem;
+  font-weight: 700;
+  color: #000000;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+.feature-card p {
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+
+/* ====== Fade Animation ====== */
+.fade-up {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity .8s ease-out, transform .8s ease-out;
+}
+
+.fade-up.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ไอคอนอยู่ตรงกลางและขนาดเท่ากัน */
+.feature-card img {
+  width: 90px;
+  height: 90px;
+  margin: 0 auto 15px auto;
+  display: block;
+}
+
+/* =========================
+   วิธีการใช้งาน
+========================= */
+
+.howto-container {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  max-width: 1200px;
+  margin: 80px auto;
+  padding: 20px;
+}
+
+.howto-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.howto-image {
+  width: 90%;
+  max-width: 300px;
+  height: auto;
+  opacity: 0.95;
+}
+
+.howto-right {
+  flex: 1;
+}
+
+.howto-title {
+  font-size: 2.4rem;
+  color: #5b6d49;
+  margin-bottom: 30px;
+  font-weight: 700;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+.howto-step {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.step-number {
+  width: 45px;
+  height: 45px;
+  background: #5b6d49;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 50%;
+  font-size: 1.4rem;
+  font-weight: 700;
+}
+
+.howto-step p {
+  font-size: 1.1rem;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* รองรับมือถือ */
+@media (max-width: 900px) {
+  .howto-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .howto-step {
+    justify-content: center;
+  }
+}
+
+/* ===== ทำให้หัวข้อทุก section เท่ากันในมือถือ ===== */
+@media (max-width:768px){
+
+.section-title,
+.howto-title,
+.about-section h1{
+font-size:1.9rem;
+}
+
+}

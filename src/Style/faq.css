@@ -1,0 +1,111 @@
+/* ===============================
+   FAQ PAGE STYLE – FOOD5CHECK
+   =============================== */
+
+
+/* ===== Page Background ===== */
+body {
+  background-color: #f6f8fb;
+  color: #1f2937;
+}
+
+/* ===== Main Container ===== */
+.faq-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 120px 32px 50px;   /* เว้นพื้นที่ด้านบนกัน navbar */
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+/* ===== Title ===== */
+.faq-title {
+  margin-top: 50px;
+  margin-bottom: 30px;
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #000000;
+  text-align: center;
+  letter-spacing: 1px;
+}
+
+
+/* ===== Subtitle ===== */
+.faq-subtitle {
+  text-align: center;
+  font-size: 16px;
+  color: #6b7280;
+  margin-bottom: 40px;
+  line-height: 1.6;
+}
+
+/* ===== FAQ Item ===== */
+.faq-item {
+  padding: 22px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.faq-item:last-child {
+  border-bottom: none;
+}
+
+/* ===== Question ===== */
+.faq-item h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+/* ===== Answer ===== */
+.faq-item p {
+  font-size: 15px;
+  color: #374151;
+  line-height: 1.75;
+}
+
+/* ===== Optional Back Link ===== */
+.back-link {
+  display: inline-block;
+  margin-top: 30px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #16a34a;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.back-link:hover {
+  color: #15803d;
+}
+
+
+/* ===============================
+   Responsive Design
+   =============================== */
+
+@media (max-width: 768px) {
+
+  .faq-container {
+    padding: 100px 20px 40px;   /* เว้น navbar มือถือ */
+    margin: 0 16px;
+  }
+
+  .faq-title {
+    font-size: 1.9rem;
+  }
+
+  .faq-subtitle {
+    font-size: 15px;
+  }
+
+  .faq-item h3 {
+    font-size: 17px;
+  }
+
+  .faq-item p {
+    font-size: 14px;
+  }
+
+}

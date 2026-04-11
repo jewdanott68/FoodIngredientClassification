@@ -1,0 +1,152 @@
+.dashboard-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+  font-size: 2.4rem;
+  font-weight: 700;
+  color: #000000;
+}
+
+.dashboard-header p {
+  color: #666;
+  margin-top: 6px;
+}
+
+/* FILTER */
+.dashboard-filter {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 20px 0 30px;
+}
+
+.dashboard-filter button {
+  padding: 8px 18px;
+  border-radius: 20px;
+  border: 1px solid #1b5e20;
+  background: #fff;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.dashboard-filter button.active {
+  background: #1b5e20;
+  color: #fff;
+}
+
+/* CARDS */
+.dashboard-cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #ffffff;
+  padding: 18px 26px;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  min-width: 160px;
+}
+
+.card h3 {
+  font-size: 14px;
+  color: #555;
+}
+
+.card p {
+  font-size: 18px;
+  font-weight: bold;
+  color: #1b5e20;
+}
+
+/* DONUT */
+.pie-chart-wrapper {
+  display: flex;
+  justify-content: center;
+  margin: 16px auto 24px;
+}
+
+/* ⭐ ตัวคุมขนาดกราฟจริง */
+.pie-chart-canvas {
+  position: relative;
+  width: 650px;
+  height: 550px;
+}
+
+/* ข้อความกลางโดนัท */
+.pie-center-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* กลางแนวนอน */
+  justify-content: center;
+  /* กลางแนวตั้ง */
+  text-align: center;
+  pointer-events: none;
+  transform: translateX(-80px);
+  /* ⭐ ขยับไปทางซ้าย */
+}
+
+
+
+.pie-center-text span {
+  font-size: 14px;
+  color: #666;
+}
+
+.pie-center-text h3 {
+  margin-top: 6px;
+  font-size: 18px;
+  font-weight: bold;
+  color: #1b5e20;
+}
+
+/* SUMMARY */
+.dashboard-summary {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 22px;
+  background: #f4f7f2;
+  border-radius: 16px;
+  text-align: center;
+  margin-top: 12px;
+}
+
+.dashboard-summary .recommendation {
+  font-weight: 500;
+  color: #2e7d32;
+}
+
+/* LOADING */
+.dashboard-loading {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 18px;
+}
+
+@media (max-width:768px){
+
+.pie-chart-canvas{
+  width:100%;
+  height:auto;
+}
+
+.dashboard-cards{
+  flex-direction:column;
+}
+
+}
